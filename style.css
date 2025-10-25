@@ -1,0 +1,323 @@
+/* ========== GOOGLE FONT ========== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+/* ========== GLOBAL STYLE ========== */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #ffffff;
+  color: #000;
+}
+
+/* ==========================
+   BOOKING SECTION DESIGN
+   ========================== */
+.booking-section {
+  background: linear-gradient(135deg, #497de9, #4f6be6);
+  color: white;
+  border-radius: 40px;
+  text-align: center;
+  padding: 60px 40px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  width: 80%;
+  max-width: 1000px;
+  margin: 60px auto; /* পেজের মাঝে রাখতে */
+}
+
+.booking-section h2 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.booking-section p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+  margin-bottom: 40px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 40px;
+  padding: 15px 25px;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.outline-btn {
+  border: 2px solid white;
+  color: white;
+  background: transparent;
+}
+
+.outline-btn:hover {
+  background: white;
+  color: #497de9;
+}
+
+.fill-btn {
+  background: #e9edf9;
+  color: #3a59d6;
+  border: none;
+}
+
+.fill-btn:hover {
+  background: white;
+  color: #2a46b4;
+}
+
+.btn i {
+  font-size: 1.2rem;
+}
+
+/* ==========================
+   FOOTER SECTION DESIGN
+   ========================== */
+.footer {
+  background-color: #0a0e2a;
+  padding: 40px 5%;
+  color: #d1d1d1;
+  height: auto;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 40px;
+}
+
+.footer-col h2.logo {
+  color: #ffffff;
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+
+.footer-col p {
+  color: #bfbfbf;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.footer-col h3 {
+  font-size: 18px;
+  color: #ffffff;
+  margin-bottom: 15px;
+  position: relative;
+}
+
+.footer-col h3::after {
+  content: "";
+  width: 40px;
+  height: 2px;
+  background: #00b8ff;
+  position: absolute;
+  bottom: -6px;
+  left: 0;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+  color: #bfbfbf;
+  text-decoration: none;
+  transition: color 0.3s;
+  font-size: 14px;
+}
+
+.footer-col ul li a:hover {
+  color: #00b8ff;
+}
+
+/* Contact Info */
+.contact-info li {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+}
+
+.contact-info i {
+  color: #00b8ff;
+  margin-right: 10px;
+  font-size: 16px;
+}
+
+/* Social Links */
+.social-links {
+  margin-top: 15px;
+}
+
+.social-links a {
+  display: inline-block;
+  background: #141a3a;
+  color: #ffffff;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 35px;
+  margin-right: 10px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+  background: #00b8ff;
+  color: #fff;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+  text-align: center;
+  margin-top: 50px;
+  border-top: 1px solid #1c234b;
+  padding-top: 20px;
+}
+
+.footer-bottom p {
+  font-size: 13px;
+  color: #9da5c0;
+}
+
+/* ========================================
+   PATIENT TESTIMONIALS SECTION - FIXED
+   ======================================== */
+.testimonials-section {
+    padding: 80px 8%;
+    background-color: #f8f9ff;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+}
+
+.testimonials-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.testimonials-title {
+    font-size: 2.4rem;
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 12px;
+}
+
+.testimonials-subtitle {
+    font-size: 1.1rem;
+    color: #7f8c8d;
+    margin-bottom: 50px;
+    font-style: italic;
+}
+
+/* 2×2 গ্রিড ফোর্স করা হলো */
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* মোবাইলে ১ কলাম */
+@media (max-width: 992px) {
+    .testimonials-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.testimonial-card {
+    background: #ffffff;
+    padding: 28px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    text-align: left;
+    transition: all 0.3s ease;
+    border: 1px solid #eef1f6;
+    position: relative;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+.testimonial-quote {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: #34495e;
+    margin-bottom: 22px;
+    padding-left: 30px;
+    position: relative;
+}
+
+/* ইনভার্টেড কমা ঠিক করা */
+.testimonial-quote::before {
+    content: '“';
+    font-family: Georgia, serif;
+    font-size: 60px;
+    color: #4a90e2;
+    position: absolute;
+    left: 0;
+    top: -10px;
+    line-height: 1;
+    opacity: 0.7;
+}
+
+.testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.author-img {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center top; 
+    border: 3px solid #4a90e2;
+}
+
+.author-name {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #4a90e2;
+    margin: 0;
+}
+
+.author-role {
+    font-size: 0.9rem;
+    color: #95a5a6;
+    margin: 2px 0 0;
+}
+
+/* ছোট স্ক্রিনে */
+@media (max-width: 768px) {
+    .testimonials-section {
+        padding: 60px 5%;
+    }
+    .testimonials-title {
+        font-size: 2rem;
+    }
+}
+
+
